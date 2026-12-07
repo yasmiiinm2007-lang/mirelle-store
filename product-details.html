@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product | MIRELLE – Skincare &amp; Makeup</title>
+  <meta name="description" content="Product details from MIRELLE skincare and makeup.">
+  <meta name="theme-color" content="#F8F6F0">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="product-details">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <noscript><p class="noscript">Please enable JavaScript to browse the MIRELLE collection.</p></noscript>
+    <div class="container">
+      <nav class="breadcrumb breadcrumb--pd" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a id="crumb-category" href="shop.html">Category</a></li>
+          <li><span id="crumb-name" aria-current="page">Product</span></li>
+        </ol>
+      </nav>
+    </div>
+
+    <section class="pd container" id="pd-root" aria-live="polite">
+      <div class="pd__gallery"><div class="pd__main skeleton"></div></div>
+      <div class="pd__info"><span class="skeleton skeleton--line"></span><span class="skeleton skeleton--line skeleton--short"></span></div>
+    </section>
+
+    <div id="pd-extra">
+      <section class="section section--tint reviews" id="reviews" aria-labelledby="reviews-title">
+        <div class="container">
+          <header class="section-head" data-reveal>
+            <p class="eyebrow">Reviews</p>
+            <h2 class="section-title" id="reviews-title">Customer Reviews</h2>
+          </header>
+          <div class="reviews__layout" id="reviews-body"></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="related-title">
+        <div class="container">
+          <header class="section-head section-head--split">
+            <div><p class="eyebrow">Complete the ritual</p><h2 class="section-title" id="related-title">You May Also Like</h2></div>
+            <a class="link-arrow" href="shop.html">Continue shopping <span class="link-arrow__icon" aria-hidden="true">&rarr;</span></a>
+          </header>
+          <div class="product-grid" id="related-grid"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/validators.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/product-details.js"></script>
+</body>
+</html>

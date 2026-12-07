@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login / Register | MIRELLE – Skincare &amp; Makeup</title>
+  <meta name="description" content="Sign in or create a MIRELLE account (demo mode).">
+  <meta name="theme-color" content="#F8F6F0">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="auth">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <noscript><p class="noscript">Please enable JavaScript to browse the MIRELLE collection.</p></noscript>
+    <section class="auth">
+      <div class="auth__visual" aria-hidden="true">
+        <img src="assets/images/scenes/about-skin.svg" alt="" width="800" height="1000" loading="lazy">
+        <div class="auth__quote"><p>“Beauty begins with you.”</p></div>
+      </div>
+
+      <div class="auth__panel">
+        <div class="auth__card">
+          <a class="auth__logo" href="index.html" aria-label="MIRELLE home"><img src="assets/logo/logo-full.png" alt="MIRELLE – Skincare &amp; Makeup" width="839" height="514"></a>
+          <p class="demo-banner"><strong>Demo mode.</strong> No real accounts are created and passwords are never stored. This only simulates signing in on this device.</p>
+
+          <div id="auth-forms">
+            <div class="tabs" role="tablist" aria-label="Account">
+              <button class="tabs__tab" role="tab" id="tab-login" data-tab="login" aria-controls="panel-login" aria-selected="true">Login</button>
+              <button class="tabs__tab" role="tab" id="tab-register" data-tab="register" aria-controls="panel-register" aria-selected="false" tabindex="-1">Register</button>
+            </div>
+
+            <div role="tabpanel" id="panel-login" aria-labelledby="tab-login">
+              <form id="login-form" novalidate>
+                <div class="field"><label for="login-email">Email</label><input id="login-email" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+                <div class="field">
+                  <label for="login-password">Password</label>
+                  <div class="field__control"><input id="login-password" name="password" type="password" autocomplete="current-password"><button class="field__toggle" type="button" data-toggle-password="login-password" aria-label="Show password" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+                </div>
+                <div class="field field--check"><label class="choice choice--check"><input type="checkbox" id="login-remember" name="remember"><span>Remember me</span></label></div>
+                <button class="btn btn--primary btn--block btn--lg" type="submit">Login</button><p class="form-status" role="status" aria-live="polite"></p>
+              </form>
+              <p class="auth__switch">New to MIRELLE? <a href="#register" data-switch-tab="register">Create an account</a></p>
+            </div>
+
+            <div role="tabpanel" id="panel-register" aria-labelledby="tab-register" hidden>
+              <form id="register-form" novalidate>
+                <div class="field"><label for="reg-name">Full name</label><input id="reg-name" name="name" type="text" autocomplete="name"></div>
+                <div class="field"><label for="reg-email">Email</label><input id="reg-email" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+                <div class="field">
+                  <label for="reg-password">Password</label>
+                  <div class="field__control"><input id="reg-password" name="password" type="password" autocomplete="new-password"><button class="field__toggle" type="button" data-toggle-password="reg-password" aria-label="Show password" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+                  <p class="field__hint">At least 8 characters, with a letter and a number.</p>
+                </div>
+                <div class="field">
+                  <label for="reg-confirm">Confirm password</label>
+                  <div class="field__control"><input id="reg-confirm" name="confirm" type="password" autocomplete="new-password"><button class="field__toggle" type="button" data-toggle-password="reg-confirm" aria-label="Show password" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+                </div>
+                <div class="field field--check"><label class="choice choice--check"><input type="checkbox" id="reg-terms" name="terms"><span>I understand this is a demo and no real account is created.</span></label></div>
+                <button class="btn btn--primary btn--block btn--lg" type="submit">Create Account</button>
+              </form>
+              <p class="auth__switch">Already have an account? <a href="#login" data-switch-tab="login">Login</a></p>
+            </div>
+          </div>
+
+          <div class="account-panel" id="account-panel" hidden>
+            <span class="account-panel__avatar" id="account-initial" aria-hidden="true">M</span>
+            <h2 class="account-panel__name">Welcome, <span id="account-name"></span></h2>
+            <p class="account-panel__email" id="account-email"></p>
+            <p class="muted">You are signed in to the demo on this device only.</p>
+            <div class="account-panel__actions">
+              <a class="btn btn--primary" href="shop.html">Continue shopping</a>
+              <a class="btn btn--outline" href="wishlist.html">My wishlist</a>
+              <button class="btn btn--ghost" type="button" id="logout-btn">Sign out</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/validators.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/auth-page.js"></script>
+</body>
+</html>

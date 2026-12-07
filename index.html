@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MIRELLE – Skincare &amp; Makeup | Beauty Begins With You</title>
+  <meta name="description" content="MIRELLE is a premium skincare and makeup brand. Discover considered everyday rituals, from serums and moisturizers to lipsticks and palettes.">
+  <meta name="theme-color" content="#F8F6F0">
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <noscript><p class="noscript">Please enable JavaScript to browse the MIRELLE collection.</p></noscript>
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Skincare &amp; Makeup</p>
+          <h1 class="hero__title" id="hero-title">Beauty begins <em>with you.</em></h1>
+          <p class="hero__lead">Considered skincare and makeup for everyday rituals. Soft textures, quiet colour and thoughtful details, designed to make you feel like yourself.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--lg" href="shop.html">Shop Now</a>
+            <a class="btn btn--outline btn--lg" href="#categories">Explore Collection</a>
+          </div>
+          <ul class="hero__meta" aria-label="What MIRELLE stands for">
+            <li><strong>Everyday</strong><span>rituals</span></li>
+            <li><strong>Considered</strong><span>formulas</span></li>
+            <li><strong>Quiet</strong><span>luxury</span></li>
+          </ul>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__arch"><img src="assets/images/scenes/hero.svg" alt="Editorial still life of MIRELLE serum, moisturizer and lipstick on ivory plinths" width="1000" height="1240" fetchpriority="high"></div>
+          <a class="hero__inset" href="product-details.html?id=1">
+            <img src="assets/images/scenes/hero-inset.svg" alt="MIRELLE Gentle Facial Cleanser" width="600" height="800">
+            <span class="hero__inset-label"><small>Featured</small>Gentle Facial Cleanser</span>
+          </a>
+          <span class="hero__orb" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section" id="categories" aria-labelledby="cat-title">
+      <div class="container">
+        <header class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">Collections</p>
+          <h2 class="section-title" id="cat-title">Shop by Category</h2>
+          <p class="section-sub">Find your ritual, from first cleanse to final finishing touch.</p>
+        </header>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <!-- BEST SELLERS -->
+    <section class="section section--tint" aria-labelledby="best-title">
+      <div class="container">
+        <header class="section-head section-head--split" data-reveal>
+          <div>
+            <p class="eyebrow">Most loved</p>
+            <h2 class="section-title" id="best-title">Best Sellers</h2>
+          </div>
+          <a class="link-arrow" href="shop.html?sort=rating">View all products <span class="link-arrow__icon" aria-hidden="true">&rarr;</span></a>
+        </header>
+        <div class="product-grid" id="bestsellers-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- PROMO BANNER -->
+    <section class="section section--flush" aria-labelledby="promo-title">
+      <div class="container">
+        <div class="promo-banner" data-reveal>
+          <img class="promo-banner__bg" src="assets/images/scenes/promo.svg" alt="" width="1600" height="800" loading="lazy">
+          <div class="promo-banner__copy">
+            <p class="eyebrow">Limited-time offer</p>
+            <h2 class="promo-banner__title" id="promo-title">Your Beauty Essentials, <em>All in One Place.</em></h2>
+            <p>Build your ritual and enjoy 10% off with code <strong>MIRELLE10</strong> in your bag.</p>
+            <a class="btn btn--dark btn--lg" href="shop.html">Shop the Edit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW ARRIVALS -->
+    <section class="section" aria-labelledby="new-title">
+      <div class="container">
+        <header class="section-head section-head--split" data-reveal>
+          <div>
+            <p class="eyebrow">Just landed</p>
+            <h2 class="section-title" id="new-title">New Arrivals</h2>
+          </div>
+          <a class="link-arrow" href="shop.html?sort=newest">Shop new in <span class="link-arrow__icon" aria-hidden="true">&rarr;</span></a>
+        </header>
+        <div class="product-grid" id="new-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- BRAND STORY -->
+    <section class="section section--tint story" aria-labelledby="story-title">
+      <div class="container story__grid">
+        <div class="story__media" data-reveal>
+          <img src="assets/images/scenes/story.svg" alt="MIRELLE night cream and serum arranged on an ivory podium" width="900" height="1100" loading="lazy">
+        </div>
+        <div class="story__copy" data-reveal>
+          <p class="eyebrow">Our story</p>
+          <h2 class="section-title" id="story-title">Confidence is the<br><em>quietest kind of luxury.</em></h2>
+          <p>MIRELLE was imagined as a gentler way to approach beauty. Not a long list of steps, but a few thoughtful rituals that help you feel at home in your own skin.</p>
+          <p>Every texture, shade and detail is chosen to feel considered, so self-care becomes a moment you look forward to, not another task on the list.</p>
+          <a class="btn btn--outline" href="about.html">Our Story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section" aria-labelledby="rev-title">
+      <div class="container">
+        <header class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">Kind words</p>
+          <h2 class="section-title" id="rev-title">What Our Customers Say</h2>
+          <p class="section-sub">Sample reviews shown for demonstration purposes.</p>
+        </header>
+        <div class="reviews-grid" id="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter" id="newsletter" aria-labelledby="news-title">
+      <div class="container newsletter__inner" data-reveal>
+        <div class="newsletter__copy">
+          <p class="eyebrow">Stay close</p>
+          <h2 class="section-title" id="news-title">Join the MIRELLE ritual</h2>
+          <p>Be the first to hear about new arrivals, rituals and offers. No noise, only the good stuff.</p>
+        </div>
+        <form class="newsletter__form" data-newsletter-form novalidate>
+          <div class="field">
+            <label for="news-email">Email address</label>
+            <input id="news-email" name="email" type="email" placeholder="you@example.com" autocomplete="email">
+          </div>
+          <button class="btn btn--dark btn--lg" type="submit">Subscribe</button>
+          <p class="newsletter-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/validators.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
